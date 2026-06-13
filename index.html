@@ -1,0 +1,135 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Happy Holi 2026 🎨</title>
+    <link rel="stylesheet" href="style.css">
+    <link href="https://fonts.googleapis.com/css2?family=Dancing+Script:wght@700&family=Poppins:wght@400;600&display=swap" rel="stylesheet">
+</head>
+<body>
+    <!-- Floating Colors Background -->
+    <div class="floating-colors">
+        <div class="color-ball"></div>
+        <div class="color-ball"></div>
+        <div class="color-ball"></div>
+        <div class="color-ball"></div>
+        <div class="color-ball"></div>
+    </div>
+
+    <!-- Navigation -->
+    <nav>
+        <div class="logo">🎨 Holi 2026</div>
+        <ul class="nav-links">
+            <li><a href="#home">Home</a></li>
+            <li><a href="#about">About</a></li>
+            <li><a href="#game">Play Game</a></li>
+            <li><a href="#greetings">Greetings</a></li>
+        </ul>
+    </nav>
+
+    <!-- Hero Section -->
+    <section id="home" class="hero">
+        <div class="hero-content">
+            <h1 class="holi-title">Happy Holi</h1>
+            <p class="holi-subtitle">May your life be as colorful as the festival of colors!</p>
+            <div class="color-spray">
+                <span style="--i:1">🟡</span>
+                <span style="--i:2">🔴</span>
+                <span style="--i:3">🟢</span>
+                <span style="--i:4">🔵</span>
+                <span style="--i:5">🟣</span>
+            </div>
+            <button class="cta-btn" onclick="scrollToSection('about')">Explore Holi</button>
+        </div>
+        <div class="hero-image">
+            <div class="color-circle"></div>
+            <div class="color-circle"></div>
+            <div class="color-circle"></div>
+        </div>
+    </section>
+
+    <!-- About Section -->
+    <section id="about" class="about">
+        <h2>About Holi</h2>
+        <div class="about-cards">
+            <div class="card">
+                <div class="card-icon">🌸</div>
+                <h3>Festival of Colors</h3>
+                <p>Holi celebrates the arrival of spring and the victory of good over evil. People throw colored powders and water at each other.</p>
+            </div>
+            <div class="card">
+                <div class="card-icon">🔥</div>
+                <h3>Bonfire Night</h3>
+                <p>The night before Holi, Holika Dahan celebrates the burning of demoness Holika. People gather around bonfires.</p>
+            </div>
+            <div class="card">
+                <div class="card-icon">💐</div>
+                <h3>Love & Unity</h3>
+                <p>Holi breaks social barriers. Everyone becomes equal regardless of caste, creed, or status. It's a day of forgiveness.</p>
+            </div>
+        </div>
+    </section>
+
+    <!-- Interactive Color Game -->
+    <section id="game" class="game-section">
+        <h2>🎮 Virtual Color Throw</h2>
+        <p>Click anywhere to throw colors!</p>
+        <div class="game-area" id="gameArea">
+            <div class="cursor-color"></div>
+        </div>
+        <div class="color-palette">
+            <button class="color-btn" style="background: #FF6B6B" onclick="setColor('#FF6B6B')"></button>
+            <button class="color-btn" style="background: #4ECDC4" onclick="setColor('#4ECDC4')"></button>
+            <button class="color-btn" style="background: #FFE66D" onclick="setColor('#FFE66D')"></button>
+            <button class="color-btn" style="background: #95E1D3" onclick="setColor('#95E1D3')"></button>
+            <button class="color-btn" style="background: #F38181" onclick="setColor('#F38181')"></button>
+            <button class="color-btn" style="background: #AA96DA" onclick="setColor('#AA96DA')"></button>
+        </div>
+    </section>
+
+    <!-- Greetings Section -->
+    <section id="greetings" class="greetings-section">
+        <h2>🎑 Create Holi Greeting</h2>
+        <div class="greeting-maker">
+            <div class="greeting-preview" id="greetingCard">
+                <div class="greeting-content">
+                    <h3 id="greetingText">Happy Holi!</h3>
+                    <p id="greetingMessage">Wishing you a colorful and joyful celebration!</p>
+                    <div class="greeting-colors">
+                        <span class="holi-powder"></span>
+                        <span class="holi-powder"></span>
+                        <span class="holi-powder"></span>
+                    </div>
+                </div>
+            </div>
+            <div class="greeting-controls">
+                <input type="text" id="nameInput" placeholder="Your Name" oninput="updateGreeting()">
+                <input type="tel" id="phoneInput" placeholder="Enter Mobile Number" pattern="[0-9]{10,15}">
+                <select id="themeSelect" onchange="changeTheme()">
+                    <option value="traditional">Traditional</option>
+                    <option value="modern">Modern</option>
+                    <option value="fun">Fun</option>
+                </select>
+                <button class="share-btn" onclick="shareGreeting()">📤 Share Greeting</button>
+            </div>
+        </div>
+    </section>
+
+    <!-- Footer -->
+    <footer>
+        <div class="footer-content">
+            <h3>🎨 Happy Holi 2026 🎨</h3>
+            <p>May your life be filled with colors of joy, love, and happiness!</p>
+            <div class="social-links">
+                <a href="#" id="fb">Facebook</a>
+                <a href="#" id="insta">Instagram</a>
+                <a href="#" id="tw">Twitter</a>
+            </div>
+            <span id="name">「 ✦ Ankit SIngh ✦ 」</span>
+        </div>
+    </footer>
+
+    <script src="script.js"></script>
+</body>
+</html>
